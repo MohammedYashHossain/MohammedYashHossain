@@ -3,7 +3,7 @@
 <h3 align="center">Building. Balling. Coding.</h3>
 
 <p align="center">
-  Rutgers CS + Economics student focused on AI research, machine learning, robotics, full-stack software, and startup products.
+  Stockton CS + Economics student focused on AI research, machine learning, robotics, full-stack software, and startup products.
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 ## About Me
 
-- Studying **Computer Science & Economics** at **Rutgers University**
+- Studying **Computer Science & Economics** at **Stockton University**
 - Interested in **AI research, machine learning engineering, robotics, full-stack software, and startup development**
 - Currently working across **Python, PyTorch, ROS, React, Node.js, Flutter, SQL, and data-driven products**
 - Outside of tech, I play volleyball, create content, and help run **Holiday Handouts**, a nonprofit I co-founded with my roommates to support the Newark community
@@ -103,7 +103,7 @@
 - **Artificial Intelligence Intern - Diakon Solutions**  
   AI research and technical analysis for aerospace and aviation initiatives.
 
-- **Technical Specialist - Launch Circuit Labs, Rutgers University**  
+- **Technical Specialist - Launch Circuit Labs, Stockton University**  
   Full-stack applications for startup teams using React, Node.js, REST APIs, and SQL.
 
 - **Machine Learning Engineering Intern - Ideal Institute of Technology**  
