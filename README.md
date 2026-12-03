@@ -103,7 +103,7 @@
 - **Artificial Intelligence Intern - Diakon Solutions**  
   AI research and technical analysis for aerospace and aviation initiatives.
 
-- **Technical Specialist - Launch Circuit Labs, Stockton University**  
+- **Technical Specialist - Launch Circuit Labs, Rutgers University**  
   Full-stack applications for startup teams using React, Node.js, REST APIs, and SQL.
 
 - **Machine Learning Engineering Intern - Ideal Institute of Technology**  
